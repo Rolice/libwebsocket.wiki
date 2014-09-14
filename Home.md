@@ -1,4 +1,5 @@
 Welcome to the **libwebsocket** wiki!
+
 The contents here are documenting the **libwebsocket** project.
 
 The library is designed on Linux platforms (Debian and subsequent releases). Originally it was part of an native application for Raspberry Pi as it was communication module to control certain features and behavior of robotized installation, through web browsers.
