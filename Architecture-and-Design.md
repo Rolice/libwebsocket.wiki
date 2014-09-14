@@ -1,0 +1,1 @@
+The library architecture and design are set according to the specifics of the **WebSocket Protocol** and the programming language in which the end-product is built.
