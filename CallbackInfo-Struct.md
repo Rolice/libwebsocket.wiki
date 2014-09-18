@@ -19,3 +19,22 @@ struct CallbackInfo
 	}
 };
 ```
+
+The **type** field comes from enum definition and serve to designate what is the kind of the callback (when to trigger):
+
+```
+enum CallbackType
+{
+	CT_CONNECTED,
+	CT_DISCONNECTED,
+	CT_FRAME,
+	CT_MESSAGE
+};
+```
+The **handle** is of type `CallbackHandle` and it is randomly generated one. When registering a callback with `RegisterCallback` you will receive such handle from that method. It is declared as:
+
+```
+typedef unsigned int CallbackHandle;
+```
+
+The last field **callback** is a pointer to any function as different callbacks are with dirrent signature. It will be later casted to poper callback function signature with the aid of the **type** field. Then it will be invoked on the proper event.
