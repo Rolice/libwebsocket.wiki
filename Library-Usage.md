@@ -18,6 +18,9 @@ These headers contains declarations of main classes and callback functions which
 
 The main class is the `WebSocket`. It accepts new connections, make handshakes and provide mechanism for communication through the so called frames (WebSocket Frames). Their definition is in `Frame.hpp` header, they can also be used by the consumer applications. This header is also included inside `WebSocket.hpp` and this makes including it as is optional.
 
+# Dependencies
+The library is build with -ldl flag inside the builder script only to handle dynamic loading in future. It uses the `std::string`, `std::map`, `std::multimap`, `std::vector` and some other types of the Standard Library.
+
 # Utilizing WebSockets
 The class mentioned above `WebSocket` has to be instantiated into object, which will listen for new connections, accept them and serve them. This is simply done like:
 
