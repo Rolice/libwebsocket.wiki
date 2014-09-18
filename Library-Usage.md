@@ -99,3 +99,9 @@ websock->Listen();
 ```
 
 This is all you have to do. From now on the library is waiting for new connections and on certain events it will trigger (call) your callback functions with the proper data populated.
+
+**Note:** An option to stop listening is to call the `Stop` method on your `WebSocket` object, like:
+
+```
+websock->Stop();
+```
