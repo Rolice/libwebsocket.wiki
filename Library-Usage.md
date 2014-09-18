@@ -1,0 +1,1 @@
+To use the library in your projects you have to build them against it with the `-lwebsocket` flag.
