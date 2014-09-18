@@ -38,3 +38,5 @@ typedef unsigned int CallbackHandle;
 ```
 
 The last field **callback** is a pointer to any function as different callbacks are with dirrent signature. It will be later casted to poper callback function signature with the aid of the **type** field. Then it will be invoked on the proper event.
+
+**Note:** This struct is designed for internal libwebsocket usage. You are not required to invoke it anywhere in your code to utilize the libwebsocket functionality.
