@@ -4,7 +4,7 @@ The library architecture and design are set according to the specifics of the **
 The components of the library are devided in few logical divisions. They manage the communication, callback mechanics, threading and so on.
 
 1. Connectivity (Sockets)
-1. WebSocket Protocol (WebSocket initialization and communication via WebSocket frames)
+1. WebSocket Protocol (WebSocket handshakes, frames, etc.)
 1. Callback Mechanisms
 1. Threading and Polling (Not Implemented)
 1. Communication over SSL (Not Implemented)
