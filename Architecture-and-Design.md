@@ -1,6 +1,6 @@
 The library architecture and design are set according to the specifics of the **WebSocket Protocol** and the programming language in which the end-product is built.
 
-# Components
+## Components
 The components of the library are devided in few logical divisions. They manage the communication, callback mechanics, threading and so on.
 
 1. Connectivity (Sockets)
