@@ -1,6 +1,6 @@
 This struct is designed to unify a registed callback with all the auxiliary properties of the registration. It is defined as follows:
 
-```
+```cpp
 struct CallbackInfo
 {
 	CallbackType type;
@@ -22,7 +22,7 @@ struct CallbackInfo
 
 The **type** field comes from enum definition and serve to designate what is the kind of the callback (when to trigger):
 
-```
+```cpp
 enum CallbackType
 {
 	CT_CONNECTED,
@@ -33,7 +33,7 @@ enum CallbackType
 ```
 The **handle** is of type `CallbackHandle` and it is randomly generated one. When registering a callback with `RegisterCallback` you will receive such handle from that method. It is declared as:
 
-```
+```cpp
 typedef unsigned int CallbackHandle;
 ```
 
