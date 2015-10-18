@@ -2,7 +2,7 @@ This structure is designed to be passed and operated within callbacks. It should
 
 The struct is defined like:
 
-```
+```cpp
 struct ClientInfo
 {
     int descriptor;
